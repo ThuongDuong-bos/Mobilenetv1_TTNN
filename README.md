@@ -55,11 +55,3 @@ Generate performance report:
 tt-perf-report /output/dir > info/log/log_xx_xx.txt
 ```
 
-## Notes
-
-- Torch input: **NCHW**
-- TTNN input: **NHWC**
-- All TT tensors use **bfloat16**
-- Conv behavior is configured in `tt/configs.py`
-
----
