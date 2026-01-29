@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# OS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Logs / profiling outputs
+*.log
+*.txt
+
+# Misc
+output/
+build/
+dist/
+EOF
